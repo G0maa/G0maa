@@ -10,10 +10,10 @@
 # Salam 👋🏻, I'm Gomaa
 
 ```
-Software Engineer & Backend Developer, 2+ years building RESTful and GraphQL APIs
+Software Engineer & Backend Developer, 3+ years building RESTful and GraphQL APIs
 with Node.js, NestJS & TypeScript. TypeORM maintainer, ChromiumOS paid contributor.
 
-Interested to know about you, do not be shy to connect with my on LinkedIn 😁
+Interested to know about you, do not be shy to connect with me on LinkedIn 😁
 ```
 
 [LinkedIn](https://www.linkedin.com/in/gomaamohammed/) · [Email](mailto:midomaxgomaa@gmail.com)
